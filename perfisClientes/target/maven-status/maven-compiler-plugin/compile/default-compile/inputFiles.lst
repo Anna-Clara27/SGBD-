@@ -1,0 +1,9 @@
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\factory\ClienteFactory.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\interfaces\BancoDados.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\principal\PerfisClientes.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\sgbd\firebird\Firebird.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\sgbd\firebird\FirebirdAdapter.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\sgbd\mysql\MySQL.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\sgbd\mysql\MySQLAdapter.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\sgbd\paradox\Paradox.java
+D:\user\Documents\NetBeansProjects\perfisClientes\src\main\java\sgbd\paradox\ParadoxAdapter.java

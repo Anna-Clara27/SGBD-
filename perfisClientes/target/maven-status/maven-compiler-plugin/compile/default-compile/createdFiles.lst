@@ -1,0 +1,9 @@
+sgbd\firebird\Firebird.class
+factory\ClienteFactory.class
+sgbd\mysql\MySQL.class
+interfaces\BancoDados.class
+principal\PerfisClientes.class
+sgbd\mysql\MySQLAdapter.class
+sgbd\paradox\Paradox.class
+sgbd\paradox\ParadoxAdapter.class
+sgbd\firebird\FirebirdAdapter.class
